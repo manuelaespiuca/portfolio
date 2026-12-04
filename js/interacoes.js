@@ -40,6 +40,7 @@ tr.addEventListener('touchstart',function(e){sx=e.changedTouches[0].clientX;sy=e
 tr.addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;
  if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5)go(dx<0?next:prev);},{passive:true});
 })();
+
 (function(){var b=document.getElementById('pp');if(!b)return;
 var P='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>',
 Z='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>';

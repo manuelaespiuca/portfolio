@@ -1,7 +1,7 @@
 <a id="top"></a>
 
 <p align="center">
-  <img src="https://i.imgur.com/yu9zpky.png" alt="Wings made of braille dots, with little sparkles" width="600">
+  <img src="https://i.imgur.com/yu9zpky.png" alt="Wings made of braille dots, with sparkles" width="600">
 </p>
 
 <p align="center">
@@ -16,20 +16,20 @@ My personal portfolio website, built with plain HTML, CSS and JavaScript, no fra
 
 | Info | Details |
 |---|---|
-| Focus | software development, AI and UX/UI |
+| Field | software development, AI and UX/UI |
 | Stack | plain HTML, CSS and JavaScript |
 | Languages | Portuguese and English (PT / EN button) |
-| Theme | light and dark, follows the system until the visitor picks one |
+| Theme | light and dark, follows the system until the visitor chooses |
 | Fonts | Outfit, Playfair Display, Hanken Grotesk, Caveat and Silkscreen (Google Fonts) |
 
 ## Features
 
 - Light and dark theme, saved in the browser
 - Portuguese and English, switched without reloading the page (the choice is saved too)
-- Typing effect on the title and camera-style details over the photo, with a zoomed-in crop of the wings
+- Typing effect on the title and camera-style details over the photo, with a zoomed crop of the wings
 - Projects on a desktop: draggable folders that open windows with a description, technologies and a link to the code
-- Desktop grid that fades away where the mouse passes
-- Certifications with a filter by area and a "see all" button
+- Desktop grid that fades where the mouse passes
+- Certifications with a filter by area and a "show all" button
 - Draggable stars, reading progress bar, sections that appear on scroll and a back-to-top button
 - Respects `prefers-reduced-motion`
 - Contact form that opens the email app with the message ready
@@ -46,10 +46,10 @@ My personal portfolio website, built with plain HTML, CSS and JavaScript, no fra
 │   └── style.css                    # styles and themes
 └── js/
     ├── main.js                      # theme, language, typing, certifications, stars, form
-    ├── interacoes.js                # progress bar, back to top and sections on scroll
+    ├── interacoes.js                # progress bar, back to top and scroll reveal
     ├── pastas.js                    # project folders and windows on the desktop
-    ├── hud-asas.js                  # zoomed-in wings detail
-    └── grade.js                     # grid that reacts to the mouse
+    ├── hud-asas.js                  # zoomed wings detail
+    └── grade.js                     # mouse-reactive grid
 ```
 
 ## Contact
@@ -64,7 +64,7 @@ Copyright (c) 2026 Manuela Espiúca. All rights reserved.
 
 This website, its source code, texts, images and visual identity are protected by copyright.
 
-It is strictly **PROHIBITED**, without prior express written permission from the rights holder, to:
+It is strictly **PROHIBITED**, without prior written authorization from the rights holder, to:
 
 - Copy, reproduce or duplicate any part of this project;
 - Modify, adapt or create derivative works;

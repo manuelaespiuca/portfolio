@@ -2,7 +2,7 @@
 var src=document.getElementById('src'),desk=document.getElementById('pf-desk'),fo=document.getElementById('pf-folders');
 if(!src||!desk||!fo)return;
 function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.textContent=h;return e}
-var z=10,n=0,open={},POS=[[1,1],[20.5,2.5],[1,26],[1,51],[21,27],[21,53.5],[11,79]];
+var z=10,n=0,open={},POS=[[1,1],[21,1],[1,26],[21,26],[1,51],[21,51],[11,76]];
 // textos das janelas vêm dos cards originais (assim PT/EN continuam funcionando)
 function sync(){[].forEach.call(document.querySelectorAll('[data-sk]'),function(e){var s=src.querySelector('[data-i18n="'+e.getAttribute('data-sk')+'"]');if(s)e.innerHTML=s.innerHTML})}
 langHooks.push(sync);
